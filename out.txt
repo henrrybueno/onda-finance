@@ -1,0 +1,16 @@
+
+> jobz-talentos@0.0.0 build
+> tsc -b && vite build
+
+src/components/ui/form.tsx(5,3): error TS1484: 'ControllerProps' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/form.tsx(6,3): error TS1484: 'FieldPath' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/form.tsx(7,3): error TS1484: 'FieldValues' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/features/dashboard/TransactionsList.tsx(4,10): error TS1484: 'TransactionType' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/features/transfer/TransferForm.tsx(1,1): error TS6133: 'useState' is declared but its value is never read.
+src/features/transfer/TransferForm.tsx(26,17): error TS2353: Object literal may only specify known properties, and 'invalid_type_error' does not exist in type '{ error?: string | $ZodErrorMap<$ZodIssueInvalidType<unknown>> | undefined; message?: string | undefined; }'.
+src/features/transfer/TransferForm.tsx(59,17): error TS6133: 'data' is declared but its value is never read.
+src/hooks/use-toast.ts(132,7): error TS2353: Object literal may only specify known properties, and 'open' does not exist in type 'ToasterToast'.
+src/mocks/data.ts(1,10): error TS1484: 'Transaction' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+vite.config.ts(13,3): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and 'test' does not exist in type 'UserConfigExport'.
